@@ -1,4 +1,3 @@
-// Abstract classes: shared position, a static counter and an abstract symbol() for everything on the grid
 package pathquest.model;
 
 public abstract class GameEntity {
